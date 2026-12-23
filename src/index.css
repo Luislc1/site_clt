@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f4f6f1;
+  --color-surface: #ffffff;
+  --color-backdrop: #dce3dd;
+  --color-line: #e6eae3;
+  --color-ink: #10201a;
+  --color-soft: #4d5c54;
+  --color-muted: #5f6e66;
+  --color-coin: #f7c948;
+  --color-coin-light: #fdf3d7;
+  --color-coin-text: #8a5a00;
+  --color-coin-label: #4a3500;
+  --color-night: #0e1a14;
+  --color-record: #f03e3e;
+  --color-place: #8cb6ff;
+  --color-income: #0b7a43;
+  --color-expense: #c2410c;
+  --color-fixed: #6c4be3;
+  --color-reserve: #157f4e;
+
+  --font-title: 'Sora Variable', sans-serif;
+  --font-sans: 'Inter Variable', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', monospace;
+
+  --animate-sheet: sheet 380ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-wave: wave 900ms ease-in-out infinite alternate;
+  --animate-dot: dot 900ms ease-in-out infinite alternate;
+
+  @keyframes sheet {
+    from {
+      transform: translateY(60%);
+    }
+  }
+  @keyframes wave {
+    from {
+      transform: scaleY(0.3);
+    }
+  }
+  @keyframes dot {
+    from {
+      opacity: 0.25;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 1.5rem;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-title font-bold tracking-tight text-balance;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-3 outline-current;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
