@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de privacidade do CLT</title>
+    <meta name="description" content="Quais dados o app CLT usa, o que fica no aparelho e o que vai para o serviço de IA que você escolher." />
+    <meta name="theme-color" content="#F7C948" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/index.css" />
+    <script type="module" src="/src/fonts.ts"></script>
+  </head>
+  <body>
+    <header class="bg-coin">
+      <div class="mx-auto max-w-3xl px-5 py-6 sm:px-8">
+        <a href="./" aria-label="CLT, início" class="inline-block">
+          <img src="./logo.svg" alt="" width="123" height="40" class="h-10 w-auto" />
+        </a>
+        <h1 class="mt-10 pb-6 text-4xl leading-tight sm:text-5xl">Política de privacidade</h1>
+      </div>
+    </header>
+    <main class="mx-auto max-w-3xl px-5 py-12 text-lg leading-relaxed sm:px-8 [&_a]:font-semibold [&_a]:text-coin-text [&_a]:underline [&_a]:underline-offset-4 [&_h2]:mt-12 [&_h2]:text-2xl [&_li]:mt-2 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6">
+      <p class="text-soft">Vale para o app CLT no iOS e no Android. Atualizada em 23 de dezembro de 2026.</p>
+      <p>
+        O CLT não tem login, servidor próprio, anúncios nem ferramentas de rastreamento. O desenvolvedor não recebe os
+        dados que você registra no app. Para lançar por voz, parte dos dados vai para o serviço de inteligência
+        artificial que você escolher, e só depois que você autorizar.
+      </p>
+
+      <h2>O que fica no aparelho</h2>
+      <ul>
+        <li>Lançamentos, salários, custos fixos, reserva, seu nome (se informar) e os ajustes do app.</li>
+        <li>A chave do serviço de IA, no armazenamento seguro do sistema.</li>
+      </ul>
+      <p>
+        Se o backup do seu aparelho estiver ligado (iCloud ou Google, por exemplo), o sistema pode incluir os dados do
+        app nele. O arquivo criado em “Exportar” vai para onde você escolher e não leva a chave da IA.
+      </p>
+
+      <h2>O que vai para o serviço de IA</h2>
+      <p>Quando você lança por voz, o app envia ao serviço escolhido, usando a sua chave:</p>
+      <ul>
+        <li>o texto do que você falou, que pode ter valores, lugares e o que mais você disser;</li>
+        <li>a data de hoje e a lista de categorias;</li>
+        <li>os nomes dos seus custos fixos ativos, para reconhecer qual você quer cancelar;</li>
+        <li>as instruções do agente, inclusive o que você editou em Ajustes.</li>
+      </ul>
+      <p>
+        O app usa esses dados só para preencher o lançamento, que você confere antes de salvar. O áudio não é enviado
+        ao serviço de IA. Cada serviço trata os dados segundo a própria política:
+      </p>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy">Google (Gemini)</a>. No plano gratuito da API, o Google pode
+          usar o conteúdo enviado para melhorar os produtos dele.
+        </li>
+        <li><a href="https://openai.com/policies/privacy-policy/">OpenAI</a></li>
+        <li><a href="https://www.anthropic.com/legal/privacy">Anthropic (Claude)</a></li>
+        <li>
+          Se você configurar outro endereço compatível com a OpenAI, os dados vão para quem opera esse endereço.
+        </li>
+      </ul>
+
+      <h2>Microfone e reconhecimento de fala</h2>
+      <p>
+        O app usa o microfone só enquanto você grava um lançamento e não guarda o áudio. Quem transforma a voz em texto
+        é o reconhecimento de fala do sistema, que pode processar o áudio nos servidores da Apple (iOS) ou do provedor
+        de voz do aparelho, como o Google (Android).
+      </p>
+
+      <h2>Suas escolhas</h2>
+      <ul>
+        <li><strong>Não usar a IA:</strong> recuse a autorização ou não cadastre uma chave. Dá para lançar digitando.</li>
+        <li>
+          <strong>Parar o envio:</strong> remova a chave em Ajustes. A voz fica desativada. Você também pode negar o
+          microfone nos ajustes do aparelho.
+        </li>
+        <li><strong>Levar seus dados:</strong> exporte o backup em Ajustes.</li>
+        <li>
+          <strong>Apagar seus dados:</strong> exclua lançamentos no app ou apague o app para remover tudo o que ele
+          guarda. No iPhone, remova antes a chave em Ajustes, porque o sistema pode mantê-la depois que o app é
+          apagado. Backups que você exportou precisam ser apagados à parte.
+        </li>
+        <li>
+          <strong>Dados já enviados à IA:</strong> peça acesso ou exclusão ao próprio serviço, na conta dona da chave.
+        </li>
+      </ul>
+
+      <h2>Mudanças e contato</h2>
+      <p>
+        Se esta política mudar, a nova versão aparece nesta página com a data atualizada. Dúvidas:
+        <a href="https://github.com/Luislc1/clt/issues">abra uma questão no GitHub</a>. As questões são públicas, então
+        não inclua dados pessoais nem a sua chave.
+      </p>
+    </main>
+  </body>
+</html>

@@ -18,6 +18,7 @@ npm run dev
 | Frases da demonstração | `src/data/phrases.ts` |
 | Demonstração do celular | `src/components/Demo.tsx` |
 | Textos das seções | `src/components/` |
+| Política de privacidade completa | `privacidade.html` |
 | Cores e fontes | `src/index.css` |
 
 Cores, fontes, logo e telas vêm do mídia kit v2 do app.

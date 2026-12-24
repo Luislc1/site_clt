@@ -1,4 +1,4 @@
-import { REPO_URL } from '../data/links'
+import { PRIVACY_URL, REPO_URL } from '../data/links'
 
 const stays = ['Lançamentos, salários e reserva', 'A chave da IA, no cofre do sistema', 'O arquivo de backup, onde você escolher']
 const goes = ['O texto da frase, nunca o áudio', 'A data de hoje e a lista de categorias', 'Os nomes dos seus custos fixos, para achar o que cancelar']
@@ -34,6 +34,10 @@ export function Privacy() {
           Quem transforma a voz em texto é o reconhecimento de fala do Android ou do iOS. O código é aberto para leitura:{' '}
           <a href={REPO_URL} className="font-semibold text-coin-text underline underline-offset-4">
             confira no GitHub
+          </a>
+          . Os detalhes estão na{' '}
+          <a href={PRIVACY_URL} className="font-semibold text-coin-text underline underline-offset-4">
+            política de privacidade
           </a>
           .
         </p>
